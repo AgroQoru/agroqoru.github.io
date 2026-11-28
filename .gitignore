@@ -1,0 +1,6 @@
+dist/
+originals/
+node_modules/
+__pycache__/
+.env*
+

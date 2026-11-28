@@ -1,0 +1,17 @@
+{
+  "talk-farmers": 1,
+  "talk-field": 3,
+  "chestnut-area": 8,
+  "chestnut-cover": 9,
+  "observe-storage": 10,
+  "hero": 11,
+  "sample-field": 16,
+  "chestnuts": 17,
+  "sample-detail": 18,
+  "observe-field": 21,
+  "cover-detail": 22,
+  "method-field": 23,
+  "rural-setting": 24,
+  "rural-landscape": 27,
+  "founder": 30
+}

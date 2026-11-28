@@ -1,0 +1,302 @@
+{
+  "talk-farmers": {
+    "page": 1,
+    "variants": {
+      "480": {
+        "file": "photos/talk-farmers-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/talk-farmers-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/talk-farmers-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "talk-field": {
+    "page": 3,
+    "variants": {
+      "480": {
+        "file": "photos/talk-field-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/talk-field-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/talk-field-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "chestnut-area": {
+    "page": 8,
+    "variants": {
+      "480": {
+        "file": "photos/chestnut-area-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/chestnut-area-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/chestnut-area-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "chestnut-cover": {
+    "page": 9,
+    "variants": {
+      "480": {
+        "file": "photos/chestnut-cover-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/chestnut-cover-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/chestnut-cover-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "observe-storage": {
+    "page": 10,
+    "variants": {
+      "480": {
+        "file": "photos/observe-storage-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/observe-storage-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/observe-storage-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "hero": {
+    "page": 11,
+    "variants": {
+      "640": {
+        "file": "photos/hero-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      "1200": {
+        "file": "photos/hero-1200.webp",
+        "width": 1200,
+        "height": 900
+      },
+      "2000": {
+        "file": "photos/hero-2000.webp",
+        "width": 2000,
+        "height": 1500
+      }
+    }
+  },
+  "sample-field": {
+    "page": 16,
+    "variants": {
+      "480": {
+        "file": "photos/sample-field-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/sample-field-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/sample-field-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "chestnuts": {
+    "page": 17,
+    "variants": {
+      "480": {
+        "file": "photos/chestnuts-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/chestnuts-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/chestnuts-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "sample-detail": {
+    "page": 18,
+    "variants": {
+      "480": {
+        "file": "photos/sample-detail-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/sample-detail-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/sample-detail-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "observe-field": {
+    "page": 21,
+    "variants": {
+      "480": {
+        "file": "photos/observe-field-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/observe-field-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/observe-field-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "cover-detail": {
+    "page": 22,
+    "variants": {
+      "480": {
+        "file": "photos/cover-detail-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/cover-detail-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/cover-detail-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "method-field": {
+    "page": 23,
+    "variants": {
+      "480": {
+        "file": "photos/method-field-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/method-field-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/method-field-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "rural-setting": {
+    "page": 24,
+    "variants": {
+      "480": {
+        "file": "photos/rural-setting-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/rural-setting-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/rural-setting-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "rural-landscape": {
+    "page": 27,
+    "variants": {
+      "480": {
+        "file": "photos/rural-landscape-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/rural-landscape-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/rural-landscape-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  },
+  "founder": {
+    "page": 30,
+    "variants": {
+      "480": {
+        "file": "photos/founder-480.webp",
+        "width": 480,
+        "height": 640
+      },
+      "900": {
+        "file": "photos/founder-900.webp",
+        "width": 900,
+        "height": 1200
+      },
+      "1440": {
+        "file": "photos/founder-1440.webp",
+        "width": 1440,
+        "height": 1920
+      }
+    }
+  }
+}
