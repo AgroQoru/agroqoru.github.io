@@ -94,6 +94,7 @@ h2 + .lede { margin-top: 1.2rem; }
 .methods { background: #ebeade; }
 .method-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1rem, 3vw, 2.25rem); }
 .method-card { background: var(--paper); border: 1px solid #dedfd2; min-width: 0; }
+.method-card:only-child { grid-column: 1 / -1; width: 100%; max-width: 43rem; justify-self: center; }
 .method-media { overflow: hidden; background: #e8e9da; }
 .method-media img { width: 100%; height: clamp(12rem, 25vw, 19rem); object-fit: cover; }
 .method-media.illustration img { object-fit: contain; }

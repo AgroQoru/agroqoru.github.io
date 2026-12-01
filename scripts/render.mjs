@@ -96,7 +96,6 @@ function methods(context) {
   const { t, lang, prefix } = context;
   const definitions = [
     { key: 'chestnut', photo: 'cover-detail' },
-    { key: 'apple', illustration: 'apple.svg' },
     ...(project.crops ?? []).filter(item => item.published === true),
   ];
   const findings = records(project.findings, context);
@@ -217,7 +216,7 @@ function future(context) {
   const { t } = context;
   return `<section id="future" class="section future"><div class="wrap">
     <div class="section-intro">${sectionTitle(t.future)}</div>
-    <div class="future-grid">${t.future.plans.map(([title, body]) => `<article><h3>${escape(title)}</h3><p>${escape(body)}</p></article>`).join('')}</div>
+    <div class="future-grid">${t.future.steps.map(([title, body]) => `<article><h3>${escape(title)}</h3><p>${escape(body)}</p></article>`).join('')}</div>
   </div></section>`;
 }
 

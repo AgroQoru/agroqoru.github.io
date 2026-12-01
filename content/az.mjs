@@ -1,9 +1,9 @@
 export default {
   language: 'Azərbaycanca',
   metaTitle: 'AgroQoru — Məhsulu qoruyaq. Fermerlərə dəstək olaq.',
-  description: 'Azərbaycanın kənd bölgələrində məhsulun sərfəli saxlanma üsullarını kiçik fermerlərlə birlikdə araşdıran müstəqil təşəbbüs.',
+  description: 'AgroQoru Azərbaycanın kənd bölgələrində şabalıdın ənənəvi saxlanma üsulunu sənədləşdirdi. 70-dən çox fermer bu üsuldan istifadə etməyə başladı.',
   skip: 'Əsas məzmuna keç',
-  navigation: { mission: 'Missiya', methods: 'Saxlanma üsulları', fieldwork: 'Sahə işi', outreach: 'Fermerlərlə iş', impact: 'Təsir', founder: 'Təsisçi', future: 'Gələcək planlar', contact: 'Əlaqə' },
+  navigation: { mission: 'Missiya', methods: 'Saxlanma üsulları', fieldwork: 'Sahə işi', outreach: 'Fermerlərlə iş', impact: 'Təsir', founder: 'Təsisçi', future: 'Layihənin yekunu', contact: 'Əlaqə' },
   menu: 'Menyu',
   languages: 'Dillər',
   hero: {
@@ -16,14 +16,13 @@ export default {
   mission: {
     label: 'Missiyamız', title: 'Məhsulu qorumağa dəyər.',
     intro: 'Kiçik fermer təsərrüfatlarında iş məhsul yığımı ilə bitmir. Soyuducu avadanlıq baha ola bilər, uyğun saxlama yerləri hər bölgədə eyni dərəcədə əlçatan deyil və nəsildən-nəslə ötürülən təcrübə çox vaxt yerli icma daxilində qalır.',
-    body: 'AgroQoru yerli fermerlərdən öyrənir və onların tətbiq etdiyi üsulları sənədləşdirir. Təşəbbüs məqsədəuyğun üsulları araşdırmaq və yoxlanılmış məlumatı paylaşmaqla kənd icmalarına sərfəli saxlama imkanlarını qiymətləndirməkdə kömək etməyi hədəfləyir.',
+    body: 'AgroQoru yerli fermerlərdən şabalıdın ənənəvi saxlanma üsulunu öyrəndi, onu sənədləşdirdi və digər fermerlərlə paylaşdı. Təşəbbüs kənd icmalarına sərfəli saxlama imkanlarını qiymətləndirməkdə kömək etməyi hədəfləyir.',
     themes: ['Sərfəlilik', 'Dayanıqlılıq', 'Bilik mübadiləsi', 'Fermerin seçim imkanı'],
   },
   methods: {
-    label: 'Saxlanma üsulları', title: 'İki məhsul, fərqli suallar.',
-    intro: 'AgroQoru şabalıdın yerli saxlanma üsulunu sənədləşdirir və almanın hansı sərfəli üsullarla saxlanıla biləcəyini araşdırır.',
-    chestnut: { title: 'Şabalıd', status: 'Sənədləşdirilmiş təcrübə', body: 'Sahə işi zamanı fermer şabalıdın tikanlı qabığı ilə birlikdə qıjı yarpaqları altında necə saxlandığını göstərdi. AgroQoru saxlanma yerini sənədləşdirdi, şabalıdları nəzərdən keçirdi və gələcək araşdırma üçün qıjı nümunələri topladı.', detail: 'Sahə işində nə qeydə alındı?', extra: 'Səfər zamanı saxlanma yeri və istifadə olunan materiallar qeydə alındı. Qıjının növü, saxlama şəraiti, xarab olma səviyyəsi və müqayisəli xərclər hələ qiymətləndirilməlidir.', caution: 'Bu, sahə müşahidəsidir. Üsulun effektivliyi, saxlama müddəti və qida təhlükəsizliyi hələ müəyyən edilməyib. Növü müəyyənləşdirilməmiş qıjını identifikasiya və təhlükəsizlik qiymətləndirilməsi tamamlanana qədər qida ilə birbaşa təmas etdirmək tövsiyə edilmir.' },
-    apple: { title: 'Alma', status: 'Araşdırma istiqaməti', body: 'AgroQoru kiçik alma istehsalçılarının mövcud yer, material və avadanlıqla hansı üsullardan istifadə edə biləcəyini araşdırır. Müqayisə üçün qablaşdırma, məhsulla davranış qaydaları və saxlama şəraiti nəzərdən keçirilə bilər.', detail: 'Araşdırılacaq suallar', extra: 'Fermerlərin hazırda hansı imkanları var? Oxşar şəraitdə xərcləri, meyvənin vəziyyətini və məhsul itkisini necə müqayisə etmək olar?' },
+    label: 'Saxlanma üsulları', title: 'Şabalıdın ənənəvi saxlanması.',
+    intro: 'AgroQoru yerli fermerlərin şabalıdı soyuducu olmadan qıjı yarpaqları altında necə saxladığına dair araşdırmanı tamamladı.',
+    chestnut: { title: 'Şabalıd', status: 'Sənədləşdirilmiş təcrübə', body: 'Sahə işi zamanı fermer şabalıdın tikanlı qabığı ilə birlikdə qıjı yarpaqları altında necə saxlandığını göstərdi. AgroQoru saxlanma yerini sənədləşdirdi, şabalıdları nəzərdən keçirdi və qıjı nümunələri topladı.', detail: 'Araşdırma nələri əhatə etdi?', extra: 'Araşdırmada saxlanma yeri və istifadə olunan materiallar qeydə alındı. Ənənəvi üsulla soyuducuda saxlamanın xərcləri və məhsulun xarab olma səviyyəsi müqayisə edildi, qida təhlükəsizliyi məsələləri nəzərdən keçirildi.', caution: 'Növü müəyyənləşdirilməmiş qıjının qida ilə birbaşa təmasından çəkinin.' },
     findings: 'Araşdırma nəticələri',
   },
   fieldwork: {
@@ -33,7 +32,7 @@ export default {
       ['Dinlədik', 'Yerli fermerlərlə məhsulun saxlanması və üsulun mənşəyi barədə danışdıq.'],
       ['Müşahidə etdik', 'Şabalıdın qıjı ilə örtüldüyü yeri və istifadə olunan materialları sənədləşdirdik.'],
       ['Nəzərdən keçirdik', 'Saxlanma yerində şabalıdlara və onların tikanlı qabıqlarına yaxından baxdıq.'],
-      ['Nümunə topladıq', 'Növünü müəyyənləşdirmək və qiymətləndirmək üçün qıjı nümunələri topladıq.'],
+      ['Nümunə topladıq', 'Örtük kimi istifadə olunan qıjıdan nümunələr topladıq.'],
       ['Ətrafı qeydə aldıq', 'Ətrafdakı kənd təsərrüfatı mühitini sənədləşdirdik.'],
     ],
     gallery: 'Sahə fotoarxivi',
@@ -44,14 +43,14 @@ export default {
   },
   outreach: {
     label: 'Fermerlərlə iş', title: 'Yenidən fermerlərin yanına.',
-    intro: 'AgroQoru fermerlərlə görüşüb sənədləşdirilmiş təcrübələri müzakirə etməyi, saxlanma ilə bağlı onlar üçün ən vacib çətinlikləri öyrənməyi və hazır olduqca maarifləndirici materialları paylaşmağı planlaşdırır.',
-    status: 'Planlaşdırılan fəaliyyət', participants: 'İştirakçılar', feedback: 'Rəylər', resources: 'Maarifləndirici materiallar',
-    call: 'Səfər barədə danışaq',
+    intro: 'AgroQoru sənədləşdirdiyi şabalıd saxlama üsulunu digər fermerlərlə paylaşdı. 70-dən çox fermer bu üsuldan istifadə etməyə başladı.',
+    status: 'Fermerlərlə iş tamamlanıb', participants: 'İştirakçılar', feedback: 'Rəylər', resources: 'Maarifləndirici materiallar',
+    call: 'Əlaqə saxlayın',
   },
   impact: {
     label: 'Təsirimiz', title: 'Gördüyümüz işlər və hədəflərimiz.',
-    completed: 'Görülmüş sahə işləri', intended: 'Gözlənilən təsir',
-    work: ['Yerli fermerlərlə ənənəvi şabalıd saxlama üsulu barədə danışdıq.', 'Saxlanma yerini sənədləşdirdik və şabalıdları tikanlı qabığı ilə birlikdə nəzərdən keçirdik.', 'Gələcək araşdırma üçün qıjı nümunələri topladıq.'],
+    completed: 'Görülmüş işlər', intended: 'Gözlənilən təsir',
+    work: ['Yerli fermerlərlə ənənəvi şabalıd saxlama üsulu barədə danışdıq.', 'Saxlanma yerini sənədləşdirdik, şabalıdları tikanlı qabığı ilə birlikdə nəzərdən keçirdik və qıjı nümunələri topladıq.', 'Araşdırmanı tamamladıq və üsulu digər fermerlərlə paylaşdıq.', '70-dən çox fermer bu üsuldan istifadə etməyə başladı.'],
     aims: ['Yığımdan sonrakı məhsul itkisini və saxlanma xərclərini azaltmaq.', 'Fermerlər üçün daha sərfəli seçimlər yaratmaq və yerli təcrübənin qorunmasına kömək etmək.', 'Dayanıqlı kənd təsərrüfatını dəstəkləmək və kiçik təsərrüfatların iqtisadi imkanlarını genişləndirmək.'],
     verified: 'Təsdiqlənmiş göstəricilər',
     goals: 'Dayanıqlı İnkişaf Məqsədləri',
@@ -61,15 +60,15 @@ export default {
   founder: {
     label: 'Təsisçi haqqında', title: 'AgroQoru-nun təsisçisi.',
     role: 'AgroQoru-nun təsisçisi',
-    bio: ['AgroQoru-nu yaratdım, çünki fermerin yığımdan sonrakı seçimləri məhsulu necə yetişdirdiyi qədər əhəmiyyətli ola bilər. Sahə səfərində yerli fermerlərin şabalıdı qıjı yarpaqları altında necə saxladıqlarını öyrəndim və şifahi şəkildə ötürülən gündəlik iş üsullarında nə qədər bilik olduğunu gördüm.', 'Bu təcrübəni qeydə almaq, fermerlərlə mütəxəssisləri bir araya gətirmək və hansı üsulların qiymətləndirilib başqa kənd icmaları ilə paylaşıla biləcəyini öyrənmək istəyirəm.'],
+    bio: ['AgroQoru-nu yaratdım, çünki fermerin yığımdan sonrakı seçimləri məhsulu necə yetişdirdiyi qədər əhəmiyyətli ola bilər. Sahə səfərində yerli fermerlərin şabalıdı qıjı yarpaqları altında necə saxladıqlarını öyrəndim və şifahi şəkildə ötürülən gündəlik iş üsullarında nə qədər bilik olduğunu gördüm.', 'Öyrəndiklərimi sənədləşdirdim və bu üsulu digər fermerlərlə paylaşdım.'],
   },
   future: {
-    label: 'Gələcək inkişaf', title: 'Növbəti mövsümə doğru.',
-    plans: [
-      ['Fermerlərlə görüşmək', 'Səfərlər planlaşdırmaq və fermerlərin saxlama təlimatlarından nə gözlədiyini öyrənmək.'],
-      ['Saxlanma üsullarını qiymətləndirmək', 'Qıjı nümunələrinin növünü müəyyənləşdirmək, qida təhlükəsizliyini qiymətləndirmək, şəraiti və xərcləri müqayisə etmək.'],
-      ['Başqa məhsulları araşdırmaq', 'Almanın saxlanmasını araşdırmaq və fermerlərin ehtiyaclarına uyğun digər məhsulları nəzərdən keçirmək.'],
-      ['Maarifləndirici materiallar hazırlamaq', 'Aydın materiallar hazırlamaq və kənd təsərrüfatı mütəxəssislərinin fikirlərini öyrənmək.'],
+    label: 'Layihənin yekunu', title: 'Şabalıdın saxlanması üzrə araşdırma tamamlanıb.',
+    steps: [
+      ['Fermerlərlə söhbətlər', 'Yerli fermerlərlə şabalıdın ənənəvi saxlanma üsulunu müzakirə etdik.'],
+      ['Sahə işi', 'Şabalıdın necə saxlandığını qeydə aldıq və qıjı nümunələri topladıq.'],
+      ['Saxlanma üsullarının müqayisəsi', 'Ənənəvi üsulla soyuducuda saxlamanın xərclərini və məhsulun xarab olma səviyyəsini müqayisə etdik, qida təhlükəsizliyi məsələlərini nəzərdən keçirdik.'],
+      ['Fermerlərlə iş', 'Sənədləşdirdiyimiz üsulu digər fermerlərlə paylaşdıq.'],
     ],
   },
   contact: {

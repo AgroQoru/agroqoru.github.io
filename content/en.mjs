@@ -1,9 +1,9 @@
 export default {
   language: 'English',
   metaTitle: 'AgroQoru — Preserving Harvests. Empowering Farmers.',
-  description: 'An independent initiative exploring affordable harvest storage with small-scale farmers in rural Azerbaijan.',
+  description: 'AgroQoru documented traditional chestnut storage in rural Azerbaijan. More than 70 farmers started using the method.',
   skip: 'Skip to content',
-  navigation: { mission: 'Mission', methods: 'Storage methods', fieldwork: 'Fieldwork', outreach: 'Outreach', impact: 'Impact', founder: 'Founder', future: 'Future plans', contact: 'Contact' },
+  navigation: { mission: 'Mission', methods: 'Storage methods', fieldwork: 'Fieldwork', outreach: 'Outreach', impact: 'Impact', founder: 'Founder', future: 'Project summary', contact: 'Contact' },
   menu: 'Menu',
   languages: 'Languages',
   hero: {
@@ -16,14 +16,13 @@ export default {
   mission: {
     label: 'Our mission', title: 'A harvest is worth keeping.',
     intro: 'For small-scale farmers, the work continues after harvest. Refrigeration can be expensive, suitable storage is unevenly available, and practical knowledge can be hard to access outside the communities that hold it.',
-    body: 'AgroQoru learns from local farmers and documents the methods they use. By sharing what can be verified and exploring what needs further study, the initiative aims to make affordable storage options easier for rural communities to evaluate.',
+    body: 'AgroQoru learned from local farmers, documented their traditional chestnut storage method and shared it with other growers. The initiative aims to make affordable storage options easier for rural communities to evaluate.',
     themes: ['Affordability', 'Sustainability', 'Knowledge sharing', 'Farmer agency'],
   },
   methods: {
-    label: 'Storage methods', title: 'Two crops, different questions.',
-    intro: 'AgroQoru is documenting a local chestnut storage practice and exploring what affordable storage could look like for apples.',
-    chestnut: { title: 'Chestnuts', status: 'Documented practice', body: 'During fieldwork, a farmer showed how chestnuts in their burrs were kept beneath layers of fern leaves. AgroQoru documented the setup, examined chestnuts and collected fern samples for further study.', detail: 'What the fieldwork recorded', extra: 'The field visit recorded the arrangement and materials in use. The identity of the fern, storage conditions, spoilage rates and comparative costs remain questions for evaluation.', caution: 'This is a field observation. Effectiveness, shelf life and food safety have yet to be established. Direct food contact with unidentified fern species should wait for identification and safety evaluation.' },
-    apple: { title: 'Apples', status: 'Research focus', body: 'AgroQoru is exploring what small-scale apple growers can use with the space, materials and equipment available to them. Potential comparisons include packaging, handling practices and storage conditions.', detail: 'Questions for further study', extra: 'What storage options are available to growers now? How could an evaluation compare costs, fruit condition and losses under similar conditions?' },
+    label: 'Storage methods', title: 'Traditional chestnut storage.',
+    intro: 'AgroQoru completed its study of how local farmers store chestnuts under fern leaves without refrigeration.',
+    chestnut: { title: 'Chestnuts', status: 'Documented practice', body: 'During fieldwork, a farmer showed how chestnuts in their burrs were kept beneath layers of fern leaves. AgroQoru documented the setup, examined chestnuts and collected fern samples.', detail: 'What the study covered', extra: 'The study recorded the storage setup and materials, compared storage costs and spoilage with refrigerated storage, and reviewed food safety considerations.', caution: 'Avoid direct food contact with unidentified fern species.' },
     findings: 'Research findings',
   },
   fieldwork: {
@@ -33,7 +32,7 @@ export default {
       ['Listen', 'Spoke with local farmers about harvest storage and the origin of the practice.'],
       ['Observe', 'Documented the fern-covered chestnut storage area and the materials in use.'],
       ['Examine', 'Looked closely at the chestnuts and their burrs in the storage area.'],
-      ['Collect', 'Collected fern samples for further identification and evaluation.'],
+      ['Collect', 'Collected samples of the ferns used as a covering.'],
       ['Record the setting', 'Documented the surrounding rural agricultural environment.'],
     ],
     gallery: 'Field photo archive',
@@ -44,14 +43,14 @@ export default {
   },
   outreach: {
     label: 'Farmer outreach', title: 'Returning to the people who grow it.',
-    intro: 'AgroQoru plans to meet with farmers to discuss the documented practices, learn which storage challenges matter most to them and share educational materials as they are developed.',
-    status: 'Planned activity', participants: 'Participants', feedback: 'Feedback', resources: 'Educational materials',
-    call: 'Discuss an outreach visit',
+    intro: 'AgroQoru shared the documented chestnut storage method with other growers. More than 70 farmers started using it.',
+    status: 'Outreach completed', participants: 'Participants', feedback: 'Feedback', resources: 'Educational materials',
+    call: 'Get in touch',
   },
   impact: {
     label: 'Our impact', title: 'What we did. What we aim to change.',
-    completed: 'Completed fieldwork', intended: 'Intended impact',
-    work: ['Spoke with local farmers about traditional chestnut storage.', 'Documented a storage area and examined chestnuts in their burrs.', 'Collected fern samples for further study.'],
+    completed: 'Completed work', intended: 'Intended impact',
+    work: ['Spoke with local farmers about traditional chestnut storage.', 'Documented a storage area, examined chestnuts in their burrs and collected fern samples.', 'Completed the storage study and shared the method with other growers.', '70+ farmers started using the method.'],
     aims: ['Reduce post-harvest crop losses and storage expenses.', 'Give farmers more affordable storage choices and help preserve local knowledge.', 'Support sustainable agriculture and improve economic opportunities for small farms.'],
     verified: 'Verified figures',
     goals: 'Sustainable Development Goals',
@@ -61,15 +60,15 @@ export default {
   founder: {
     label: 'About the founder', title: 'The person behind AgroQoru.',
     role: 'Founder of AgroQoru',
-    bio: ['I started AgroQoru because a farmer’s choices after harvest can matter as much as how the crop was grown. On my field visit, I learned how local farmers stored chestnuts under fern leaves and saw how much knowledge is held in routines passed down by word of mouth.', 'I want to record that knowledge, bring farmers and specialists into the same conversation and find out which options can be evaluated and shared with other rural communities.'],
+    bio: ['I started AgroQoru because a farmer’s choices after harvest can matter as much as how the crop was grown. On my field visit, I learned how local farmers stored chestnuts under fern leaves and saw how much knowledge is held in routines passed down by word of mouth.', 'I documented what I learned and shared the method with other farmers.'],
   },
   future: {
-    label: 'Future development', title: 'The next growing season.',
-    plans: [
-      ['Meet with farmers', 'Plan outreach visits and ask growers what they need from storage guides.'],
-      ['Evaluate storage practices', 'Work toward identifying fern samples, assessing food safety and comparing storage conditions and costs.'],
-      ['Explore other crops', 'Investigate apple storage and consider additional crops based on farmers’ priorities.'],
-      ['Develop educational resources', 'Prepare clear materials and seek input from agricultural specialists.'],
+    label: 'Project summary', title: 'The chestnut storage study is complete.',
+    steps: [
+      ['Farmer interviews', 'Discussed traditional chestnut storage with local farmers.'],
+      ['Field documentation', 'Recorded how the chestnuts were stored and collected fern samples.'],
+      ['Storage comparison', 'Compared costs and spoilage with refrigerated storage and reviewed food safety considerations.'],
+      ['Farmer outreach', 'Shared the documented method with other growers.'],
     ],
   },
   contact: {

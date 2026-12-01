@@ -1,6 +1,6 @@
 # AgroQoru
 
-AgroQoru is a bilingual website for an independent social and environmental initiative in Azerbaijan. It describes fieldwork on traditional chestnut storage, research questions for apples, and planned farmer outreach.
+AgroQoru is a bilingual website for an independent social and environmental initiative in Azerbaijan. It describes completed research on traditional chestnut storage and how more than 70 farmers started using the method.
 
 The site uses pre-rendered HTML, CSS and browser JavaScript. The build uses Node.js with no npm dependencies. English lives at the site root and Azerbaijani at `/az/`. Both languages work as independent, indexable pages.
 
@@ -60,7 +60,7 @@ Add an object to the corresponding array in `content/project.mjs`. Keep a draft 
 | `metrics` | `value`, `verified: true` | `label`, optional `context` such as measurement period or source |
 | `resources` | `url` | `title` |
 
-Inside an event, each `materials` item uses the same URL and title fields as a top-level resource. Event dates, participant counts, photos, materials and feedback appear only when supplied. Documented observations and future research have different status labels.
+Inside an event, each `materials` item uses the same URL and title fields as a top-level resource. Event dates, participant counts, photos, materials and feedback appear only when supplied.
 
 ## Configure contact and sharing
 
