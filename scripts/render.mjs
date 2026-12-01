@@ -187,7 +187,7 @@ function impact(context) {
   const metrics = records(project.metrics, context).filter(item => item.verified === true);
   return `<section id="impact" class="section impact"><div class="wrap"><div class="section-intro">${sectionTitle(t.impact)}</div>
     <div class="impact-grid"><article><h3>${escape(t.impact.completed)}</h3>${list(t.impact.work)}</article>
-      <article><h3>${escape(t.impact.intended)}</h3>${list(t.impact.aims)}</article></div>
+      <article><h3>${escape(t.impact.outcomes)}</h3>${list(t.impact.results)}</article></div>
     ${metrics.length ? `<div class="records"><h3>${escape(t.impact.verified)}</h3><dl class="metrics">${metrics.map(item => `<div><dt>${escape(item[lang].label)}</dt><dd>${escape(item.value)}</dd>${item[lang].context ? `<dd class="metric-context">${escape(item[lang].context)}</dd>` : ''}</div>`).join('')}</dl></div>` : ''}
     <div class="sdg">
       <h3>${escape(t.impact.goals)}</h3>
